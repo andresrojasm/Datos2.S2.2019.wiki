@@ -33,3 +33,11 @@
 <h1>27 - Agosto - 2019 </h1>
 
 ***
+
+<h1>29 - Agosto - 2019 </h1>
+
+<li></li>
+
+<li><b>Tema: </b>Pathfinding</li>
+
+***
