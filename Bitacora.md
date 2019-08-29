@@ -1,11 +1,9 @@
 <h1>23 - Julio - 2019 </h1>
 
 <li>Presentacion de estudiantes y del profesor.</li>
-
 <li>Lectura del programa del curso por parte del profesor.</li>
-
 <li>Actividad sobre conceptos relacionados a algoritmos y estructuras de datos.</li>
-
+    
 >Se paso a un representate de cada grupo al frente para que adivinara que palabra/concepto se referian las caracteristicas que los demas decian.
 
 ***
@@ -35,9 +33,7 @@
 ***
 
 <h1>29 - Agosto - 2019 </h1>
-
 <li></li>
-
 <li><b>Tema: </b>Pathfinding</li>
 
 >Se vieron las diferentes aproximaciones
