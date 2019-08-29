@@ -40,4 +40,14 @@
 
 <li><b>Tema: </b>Pathfinding</li>
 
+>Se vieron las diferentes aproximaciones
+    <ul>
+        <li>Simple form</li>
+        <li>Random Boucing</li>
+        <li>Object Tracing</li>
+        <li>Breadth-First Search</li>
+        <li>Distance-First Search</li>
+        <li>A*</li>
+   </ul>
+
 ***
