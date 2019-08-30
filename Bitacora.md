@@ -48,6 +48,7 @@
 
 <li>Juego para no dormirnos en clase</li>
 <li>Actividad en parejas</li>
+
 >Crear un laberitno resolverlo y traer uno limpio para la siguiente clase
 
 ***
