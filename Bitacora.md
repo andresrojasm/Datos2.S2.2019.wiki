@@ -10,8 +10,9 @@
 
 <h1>30 - Julio - 2019 </h1>
 
-<li>Lecura y presentacion de las diferentes abstracciones de manejo de memoria</li>
-actividad de la reja
+<li>Lecura y presentacion de las diferentes abstracciones de manejo de memoria.</li>
+
+>Actividad de <i>La reja</i>, donde cada grupo leia una parte de la lectura, luego se mezclaban entre si, y compartian lo que habian leido con los demas companneros que no.
 
 ***
 
@@ -37,9 +38,9 @@ actividad de la reja
 
 <h1>29 - Agosto - 2019 </h1>
 <li></li>
-<li><b>Tema: </b>Pathfinding</li>
+<li><b>Tema: </b>Pathfinding.</li>
 
->Se vieron las diferentes aproximaciones
+>Se vieron las diferentes aproximaciones:
     <ul>
         <li>Simple form</li>
         <li>Random Boucing</li>
@@ -49,9 +50,9 @@ actividad de la reja
         <li>A*</li>
    </ul>
 
-<li>Juego para no dormirnos en clase</li>
-<li>Actividad en parejas</li>
+<li>Juego para no dormirnos en clase.</li>
+<li>Actividad en parejas.</li>
 
->Crear un laberitno resolverlo y traer uno limpio para la siguiente clase
+>Crear un laberitno resolverlo y traer uno limpio para la siguiente clase.
 
 ***
