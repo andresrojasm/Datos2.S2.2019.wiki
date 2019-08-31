@@ -10,6 +10,9 @@
 
 <h1>30 - Julio - 2019 </h1>
 
+<li>Lecura y presentacion de las diferentes abstracciones de manejo de memoria</li>
+actividad de la reja
+
 ***
 
 <h1>6 - Agosto - 2019 </h1>
