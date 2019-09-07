@@ -56,3 +56,16 @@
 >Crear un laberitno resolverlo y traer uno limpio para la siguiente clase.
 
 ***
+
+<h1>3 - Setiembre - 2019 </h1>
+
+<li>Resolver un laberinto distinto al hecho por el grupo y luego revisar si estaba correcto</li>
+<li>Repasar algunos conceptos de Programacion Orientada a Objetos
+
+***
+
+<h1>5 - Setiembre - 2019 </h1>
+
+<li>Quiz de punteros</li>
+
+***
