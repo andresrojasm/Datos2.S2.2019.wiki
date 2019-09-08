@@ -14,6 +14,10 @@
 
 >Actividad de <i>La reja</i>, donde cada grupo leia una parte de la lectura, luego se mezclaban entre si, y compartian lo que habian leido con los demas companneros que no.
 
+<li>Introduccion basica al Sistema Operativo.</li>
+
+<li><b>Tema: </b>Manejo y/o Gestion de Memoria.</li>
+
 ***
 
 <h1>6 - Agosto - 2019 </h1>
@@ -42,12 +46,12 @@
 
 >Se vieron las diferentes aproximaciones:
     <ul>
-        <li>Simple form</li>
-        <li>Random Boucing</li>
-        <li>Object Tracing</li>
-        <li>Breadth-First Search</li>
-        <li>Distance-First Search</li>
-        <li>A*</li>
+        <li>Simple form.</li>
+        <li>Random Boucing.</li>
+        <li>Object Tracing.</li>
+        <li>Breadth-First Search.</li>
+        <li>Distance-First Search.</li>
+        <li>A*.</li>
    </ul>
 
 <li>Juego para no dormirnos en clase.</li>
@@ -59,13 +63,13 @@
 
 <h1>3 - Setiembre - 2019 </h1>
 
-<li>Resolver un laberinto distinto al hecho por el grupo y luego revisar si estaba correcto</li>
-<li>Repasar algunos conceptos de Programacion Orientada a Objetos
+<li>Resolver un laberinto distinto al hecho por el grupo y luego revisar si estaba correcto.</li>
+<li>Repasar algunos conceptos de Programacion Orientada a Objetos.</li>
 
 ***
 
 <h1>5 - Setiembre - 2019 </h1>
 
-<li>Quiz de punteros</li>
+<li>Quiz de punteros.</li>
 
 ***
