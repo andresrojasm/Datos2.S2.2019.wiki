@@ -1,20 +1,54 @@
 Tipos de abstracciones de memoria
 
-<li>Sin Abstraccion</li>
-
->Para este tipo era obligatorio cargar todo el programa, que se iba a utilizar, en memoria primcipal.
+<li>Sin Abstraccion.</li>
 
 <ul>
 
 <dl>
 
-<dt><b>Swap:</b></dt>
+<dt>Swap:</dt>
 
-<dd>Consiste en que, a demanda, se pasaba el programa que se estaba ejecutando actualmente a memoria secundaria y se traia el programa que se estaba solicitando a memoria principal para ejecutarlo, esto tenia un alto costo ya que los tiempos de escritura y lectura de memoria secundaria son (generalmente) muy lentos</dd> 
+<dd>Consiste en que, a demanda, se pasaba el programa que se estaba ejecutando actualmente a memoria secundaria y se traia el programa que se estaba solicitando a memoria principal para ejecutarlo, esto tenia un alto costo ya que los tiempos de escritura y lectura de memoria secundaria son (generalmente) muy lentos.</dd> 
 
-<dt><b>Static Relocation:<b></dt>
+<dt>Static Relocation:</dt>
 
-<dd>Si habia espacio suficiente en memoria princpipal para poner 2 programas, el segundo se colocaba donde el primero terminaba</dd>
+<dd>Si habia espacio suficiente en memoria princpipal para poner 2 programas, el segundo se colocaba donde el primero terminaba, luego se le sumaban a todas las direcciones del segundo programa la posicion donde este iniciaba para que no existieran problemas al hacer llamadas y se buscaran en el primer programa (ya que todo programa asume que inicia en la posicion 0).</dd>
+
+</dl>
+
+</ul>
+
+<li>Espacio de dirreciones</li>
+ 
+<ul>
+
+<dl>
+
+<dt>Dynamic Relocation:</dt>
+
+<dd>Este cuenta con registros <b><i>base y limite</i></b>; el primero es el numero donde inicia el programa en memoria principal y el segundo es el numero donde termina el programa, lo que se hace es que cada vez que se ejecuta una instruccion se le sumaba el registro base y checkeaba que no se saliera del registro limite y luego se procedia con la instruccion. Por lo tanto ya no se tenia que gastar tiempo y recursos recalculanto a todo el programa como se hacia anteriormente con <i>static relocation</i>.</dd> 
+
+</dl>
+
+</ul>
+
+>Para los casos anteriores era obligatorio cargar todo el programa, que se iba a utilizar, en memoria primcipal.
+
+<li>Memoria virtual</li>
+
+<b>Vocabulario:</b>
+
+<ul>
+
+<dl>
+
+<dt>M.M.U.:</dt>
+
+<dd>Unidad de Manejo de Memoria (<i>Memory Managment Unit</i>) es una pieza de hardware que se encarga de tradurcir espacios de memoria virtuales a espacios de memoria fisicos</dd> 
+
+<dt>Pagina</dt>
+
+<dd>Segmento del codigo de tamanno constante en el que se divide el programa, delimitados por los marcos de pagina</dd>
 
 </dl>
 
