@@ -8,3 +8,64 @@ Es un conjunto de instrucciones finitas precisas, ordenadas, sin ambiguedades; d
 <li>Lenguaje natural: Este es ambiguo, por lo que no es la mejor manera de representarlo.</li>
 <li>Lenguaje formal: Este es muy tecnico no todos han de poder entenderlo.</li>
 <li>Diagramas de flujo: Son faciles de entender aun sin tener conocimineto profundo</li>
+
+<h3>Que es el analisis de algorimos?</h3>
+
+Es la metodologia para medir y estimar el consumo de recursos.<br>
+
+<b>Por que?</b>
+
+Para evaluar su idoneidad (<i>suitability</i>)
+
+<b>Como?</b>
+
+Por medio de comparaciones.
+
+<b>Para que?</b>
+
+<li>Clasificar problemas y algoritmos por dificultad.</li>
+<li>Predecir rendimiento y afinar parametros.</li>
+<li>Mejorar el entendimiento del algoritmo para mejorar su eficiencia.</li>
+<br>
+
+<b>Factores que afectan</b>
+
+<li>Computadora (CPU, RAM, disco, etc).</li>
+<li>Sistema Operativo.</li>
+<li>Lenguaje de Programacion.</li>
+<li>Compilador.</li>
+<li>Desarrollador.</li>
+<li>Tamanno del Input.</li>
+<li>Aplicaciones que se estan ejecutando.</li>
+
+<b>Como medirlo?</b>
+
+<ul>
+<dl>
+    <dt>Tiempo (CPU)</dt>
+    <dd>Cuanto tarda en ejecutarse/correr un algoritmo en un computador especifico.</dd>
+    <dt>Espacio (En disco o memoria)</dt>
+    <dd>Cuanto espacio requiere.</dd>
+</dl>
+</ul>
+
+>Se puede medir practicamente en cualquier recurso que pueda hacer sus acciones cuantificables, ejeplo: Uso de red, dispositivos de I/O, etc.
+
+<b>Modelos para medir</b>
+<ul>
+<dl>
+    <dt>Empirico</dt>
+    <dd>
+        <li>Benchmark.</li>
+    </dd>
+    <dt>Simulacional</dt>
+    <dd>
+        <li>Test case.</li>
+        <li>Datos simulados.</li>
+    </dd>
+    <dt>Analitico</dt>
+    <dd>
+        <li>Modelo matematico (tiempo/espacio).</li>
+    </dd>
+</dl>
+</ul>
