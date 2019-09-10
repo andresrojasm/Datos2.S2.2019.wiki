@@ -73,3 +73,10 @@
 <li>Quiz de punteros.</li>
 
 ***
+
+<h1>10 - Setiembre - 2019 </h1>
+
+<li>UML, Patrones y Calidad de Software.</li>
+<li>O.O.P. (object oriented programming).</li>
+
+***
