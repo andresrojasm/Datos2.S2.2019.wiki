@@ -116,3 +116,21 @@ No nos importran los ciclos, sino cuantas operaciones elementales se hacen.<br>
     </dl>
 </ul>
 
+>Se puede medir:
+    <ul>
+        <li>El mejor caso.</li>
+        <li>El peor caso.</li>
+        <li>El caso promedio.</li>
+    </ul>
+
+<b>Notacion aritmetica</b>
+
+Como el tiempo de ejecucion crece cuando el input crece, esta se naliza en el limite.
+
+<b>Big O</b>
+
+Se pone el mayor grado de complejidad. Por ejemplo: <i>f(n) = 6nT + 4T <b>=></b> O(n).</i>
+
+<b>Tipos de Complejidad</b>
+
+![](https://sebasaldivia1992.files.wordpress.com/2013/12/33a03-orden-de-complejidad2.jpg?w=593)
