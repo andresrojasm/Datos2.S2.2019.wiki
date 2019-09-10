@@ -28,4 +28,30 @@ Siempre es del tamanno de un integer, este depende del leguaje (se da en bytes).
 
 >En el shallow copy se ven reflejados los cambios que se hagan en cualquier puntero, en cambio en el deep copy el cambio en uno no es compartido en el otro.
 
-![](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.bogotobogo.com%2Fcplusplus%2Fimages%2Fpointers1%2Fdeep_vs_shallow_copy.png&f=1&nofb=1)
+![](https://www.bogotobogo.com/cplusplus/images/pointers1/deep_vs_shallow_copy.png)
+
+***
+
+<h3>Arreglos y Aritmetica de Punteros</h3>
+
+Al hacer <i>int vec[5] = {1,3,5,7}</i> se asigna 5 espacios en memoria principal de forma contigua  y <b>vec</b> contiene la referencia al primer espacio de memoria.
+
+<table>
+    <caption>Tabla 1.1 Variable, espacio en memoria al que referencian y valor.
+    <tr>
+        <td>vec</td>
+        <td>0x900</td>
+    </tr>
+    <tr>
+        <td>*(vec+1)</td>
+        <td>0x901</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>vec[1]</td>
+        <td>0x901</td>
+        <td>3</td>
+    </tr>
+</table>
+
+>Notar que en los dos ultimo si se desrefernecio la variable para acceder a su valor, en la primera no.
