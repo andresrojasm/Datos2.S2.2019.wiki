@@ -71,3 +71,31 @@ Por medio de comparaciones.
     </dd>
 </dl>
 </ul>
+
+<b>Complejidad Computacional</b>
+
+<ul>
+    <dl>
+        <dt>En espacio</dt>
+        <dt>En tiempo</dt>
+        <dd>
+            <li>Clasifica la cantidad de tiempo.</li>
+            <li>Se representa en funcion del <i>input</i></li>
+            <li>Se cuentan las <b>operaciones primitivas</b>.</li>
+            <li>Se identifica la tasa de crecimiento de la funcion.</li>
+        </dd>
+    </dl>
+</ul>
+
+<b>Clock Speed</b>
+
+Frecuencia del CPU, se mide en Hertz (Hz).<br>
+Instrucciones por ciclo.<br>
+Instrucciones por segundo.<br>
+Instrucciones elementales (tiempo constante), de estas obtenemos instrucciones compuestas.<br>
+
+<b>Instrucciones Elementales</b>
+
+Toman siempre el mismo timempo independientemente del tamanno del input.<br>
+No nos importran los ciclos, sino cuantas operaciones elementales se hacen.<br>
+<b><i>T</b></i> es una vavriable que depende de la arquitectura y el hardware. Denota el tiempo requerido para ejecutar las instrucciones.
