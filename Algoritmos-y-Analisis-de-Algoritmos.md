@@ -98,4 +98,21 @@ Instrucciones elementales (tiempo constante), de estas obtenemos instrucciones c
 
 Toman siempre el mismo timempo independientemente del tamanno del input.<br>
 No nos importran los ciclos, sino cuantas operaciones elementales se hacen.<br>
-<b><i>T</b></i> es una vavriable que depende de la arquitectura y el hardware. Denota el tiempo requerido para ejecutar las instrucciones.
+<b><i>T</b></i> es una vavriable que depende de la arquitectura y el hardware. Denota el tiempo requerido para ejecutar las instrucciones.<br>
+
+<ul>
+    <dl>
+        <dt>Instrucciones elementales que cuestan <b><i>1T</b></i></dt>
+        <dd>
+            <ul>
+                <li>Operaciones Aritmeticas Basicas (+,-,*,/).</li>
+                <li>Operaciones de Corrimiento (<i>Bitwise</i>) (<<,>>).</li>
+                <li>Operadores Logicos (&&, ||, !=, ==,etc.).</li>
+                <li>Saltos (return, llamadas a funciones).</li>
+                <li>Declaracione y Asigancione de Variables.</li>
+                <li>Acceso a una estructura indexada (vectores).</li>
+            <ul>
+        </dd>
+    </dl>
+</ul>
+
