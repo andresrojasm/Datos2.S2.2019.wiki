@@ -21,10 +21,9 @@ Siempre es del tamanno de un integer, este depende del leguaje (se da en bytes).
 
 <dl>
     <dt>Sharing</ddt>
-    <dd>Tambien conocido como <b><i>Shallow Copy</i></b>, es cuando mas de un puntero referencia al mismo dato.</dd>
-    
+        <dd>Tambien conocido como <b><i>Shallow Copy</i></b>, es cuando mas de un puntero referencia al mismo dato.</dd> 
     <dt>Deep copy</dt>
-    <dd>Donde el diferentes punteros guardan cada el mismo dato</dd>
+        <dd>Donde el diferentes punteros guardan cada el mismo dato</dd>
 </dl>
 
 >En el shallow copy se ven reflejados los cambios que se hagan en cualquier puntero, en cambio en el deep copy el cambio en uno no es compartido en el otro.
