@@ -11,11 +11,11 @@ Es un conjunto de instrucciones finitas precisas, ordenadas, sin ambiguedades; d
 
 <h3>Que es el analisis de algorimos?</h3>
 
-Es la metodologia para medir y estimar el consumo de recursos.<br>
+Es la metodologia para medir y estimar el consumo de recursos.
 
 <b>Por que?</b>
 
-Para evaluar su idoneidad (<i>suitability</i>)
+Para evaluar su idoneidad (<i>suitability</i>).
 
 <b>Como?</b>
 
@@ -37,6 +37,7 @@ Por medio de comparaciones.
 <li>Desarrollador.</li>
 <li>Tamanno del Input.</li>
 <li>Aplicaciones que se estan ejecutando.</li>
+<br>
 
 <b>Como medirlo?</b>
 
@@ -52,6 +53,7 @@ Por medio de comparaciones.
 >Se puede medir practicamente en cualquier recurso que pueda hacer sus acciones cuantificables, ejeplo: Uso de red, dispositivos de I/O, etc.
 
 <b>Modelos para medir</b>
+
 <ul>
 <dl>
     <dt>Empirico</dt>
