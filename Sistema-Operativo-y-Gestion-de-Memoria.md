@@ -61,6 +61,8 @@
 <b>Vocabulario:</b>
 
 <ul>
+El programa se divide en paginas de las cuales solo algunas son cargadas a memoria para poder ejecutar el programa, el resto se quedan en disco. Cuando se hace referencia a una pagina el CPU interactua con el MMU Para obtener la informacion de esta pagina, si esta no se encuentra en memoria se produce un <i>pagefault</i>, y se trae de disco haciendo swap con alguna pagina que este en memoria principal.<br>
+<b>Vocabulario:</b>
 
 <dl>
 
@@ -70,7 +72,7 @@
 
 <dt>Pagina</dt>
 
-<dd>Segmento del codigo de tamanno constante en el que se divide el programa, delimitados por los marcos de pagina</dd>
+<dd>Segmento del codigo de tamanno constante en el que se divide el programa, Los espacios correspondientes en memoria fisica se llaman marcos de pagina</dd>
 
 </dl>
 
