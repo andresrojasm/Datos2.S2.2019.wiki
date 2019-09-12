@@ -22,21 +22,38 @@
 
 <h1>6 - Agosto - 2019 </h1>
 
+<li>Continuacion del tema de Gestion de memoria, pero enfocado a programacion.</li>
+<ul>
+    <li>Heap.</li>
+    <li>Stack.</li>
+</ul>
+<li><b>Tema: </b>Punteros.</li>
+
 ***
 
 <h1>13 - Agosto - 2019 </h1>
+
+<li>Continuacion del tema de Gestion de memoria, pero enfocado a programacion.</li>
 
 ***
 
 <h1>20 - Agosto - 2019 </h1>
 
+<li><b>Tema: </b>Arreglos y Aritmetica de punteros.</li>
+
 ***
 
 <h1>22 - Agosto - 2019 </h1>
 
+<li><b>Tema: </b>Analisis de Algoritmos.</li>
+
 ***
 
 <h1>27 - Agosto - 2019 </h1>
+
+<li>Continuacion del tema de Analisis de algoritmos.</li>
+<li>Se realizo la clase de reposicion.</li>
+<li><b>Tema: </b>Algoritmos de busqueda.</li>
 
 ***
 
